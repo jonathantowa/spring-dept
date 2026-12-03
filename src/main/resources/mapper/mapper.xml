@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="jake.spring.dept">
+    <select id="selectAll" resultType="DeptDTO">
+        SELECT DEPTNO AS deptno,
+               DNAME  AS dname,
+               LOC    AS loc
+        FROM DEPT
+        ORDER BY DEPTNO
+    </select>
+
+    <select id="selectOne" parameterType="int" resultType="DeptDTO">
+        SELECT DEPTNO AS deptno,
+               DNAME  AS dname,
+               LOC    AS loc
+        FROM DEPT
+        WHERE DEPTNO = #{deptno}
+    </select>
+
+    <insert id="insert" parameterType="DeptDTO">
+        INSERT INTO DEPT (DEPTNO, DNAME, LOC)
+        VALUES (#{deptno}, #{dname}, #{loc})
+    </insert>
+
+    <update id="update" parameterType="DeptDTO">
+        UPDATE DEPT
+        SET DNAME = #{dname},
+            LOC   = #{loc}
+        WHERE DEPTNO = #{deptno}
+    </update>
+
+    <delete id="delete" parameterType="int">
+        DELETE FROM DEPT
+        WHERE DEPTNO = #{deptno}
+    </delete>
+</mapper>

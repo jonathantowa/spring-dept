@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE configuration
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-config.dtd">
+<configuration>
+    <settings>
+        <setting name="logImpl" value="STDOUT_LOGGING"/>
+    </settings>
+    <typeAliases>
+        <typeAlias alias="DeptDTO" type="jake.spring.dept.dto.DeptDTO"/>
+    </typeAliases>
+    <!--    <typeHandlers>-->
+    <!--        <typeHandler javaType="java.lang.String" jdbcType="VARCHAR" handler="min.springept.dto.DeptDTO"/>-->
+    <!--    </typeHandlers>-->
+</configuration>

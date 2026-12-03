@@ -1,0 +1,18 @@
+# IntelliJ 설정
+.idea/
+*.iml
+
+# Maven 빌드 결과물
+target/
+
+# 개인별 실행/임시 파일
+output/
+tmp/
+.smarttomcat/
+
+# 운영체제 파일
+.DS_Store
+Thumbs.db
+
+# DB 접속정보를 별도 파일로 분리한 경우
+db.properties
