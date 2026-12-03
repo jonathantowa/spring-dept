@@ -27,7 +27,7 @@
 
 <!-- VIDEO_EMBED: GitHub에서 업로드하여 발급받은 user-attachments/assets 영상 URL을 이 주석 바로 아래에 한 줄로 추가하세요. -->
 
-부서 목록 및 상세 조회부터 입력 오류 안내, 신규 등록, 수정, 삭제까지의 흐름을 시연합니다.
+부서 목록 조회, 입력 오류 안내, 50번 부서 등록, 지역 수정, 삭제 후 목록 복귀 과정을 시연합니다.
 
 ## 1. 프로젝트 개요
 
@@ -37,7 +37,7 @@ SpringDept는 Oracle `DEPT` 테이블의 부서 정보를 관리하는 웹 애�
 - **개발 목표:** Spring MVC의 계층별 역할과 HTTP 요청부터 DB 처리, 화면 반환까지의 흐름 이해
 - **개발 과정:** 기능별 DFD 설계 → 계층별 구현 → JSP 화면 연동 → 입력값 검증 → 빌드 및 동작 확인
 - **중점 구현:** Oracle 컬럼 기준 입력값 검증, Spring XML 설정 분리, Maven 의존성 정리
-- **AI 활용:** Codex를 활용한 요구사항 작성, 코드 검토·수정, 화면 연동 및 빌드 확인
+- **AI 활용:** Codex를 활용해 요구사항 정리와 코드 초안을 작성하고, 프로젝트에 맞게 검토·수정하며 화면 연동과 빌드 결과를 확인했습니다.
 
 ## 2. 기술 스택
 
@@ -82,18 +82,21 @@ Spring Boot 및 Gradle로의 전환도 검토했으나, 기존 Spring Framework�
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" align="center" valign="top">
       <strong>정보 수정</strong><br>
-      <img src="docs/img/dept-update.png" alt="부서 수정 화면" width="100%"><br>
+      <img src="docs/img/dept-update.png" alt="부서 수정 화면" width="480"><br>
       부서번호를 유지하고 부서명과 지역을 수정합니다.
-    </td>
-    <td width="50%" valign="top">
-      <strong>입력값 검증</strong><br>
-      <img src="docs/img/dept-validation.png" alt="입력값 검증 오류 안내" width="100%"><br>
-      입력 조건에 맞지 않는 경우 해당 입력창에 오류를 표시합니다.
     </td>
   </tr>
 </table>
+
+### 입력값 검증 화면
+
+<p align="center">
+  <img src="docs/img/dept-validation.png" alt="입력값 검증 오류 안내" width="960">
+</p>
+
+입력 조건에 맞지 않는 경우 해당 입력창에 오류를 표시합니다. Oracle 컬럼의 바이트 길이 제한에 따른 검증 방식은 [5.1 Oracle 컬럼 기준 입력값 검증](#51-oracle-컬럼-기준-입력값-검증)에서 설명합니다.
 
 <details>
 <summary><strong>추가 실행 및 처리 결과 화면 보기 (4장)</strong></summary>
