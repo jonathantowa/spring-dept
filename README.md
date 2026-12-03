@@ -8,6 +8,7 @@
 ![Spring Framework](https://img.shields.io/badge/Spring_Framework-7.0.9-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![MyBatis](https://img.shields.io/badge/MyBatis-SQL-475569?style=flat-square)
 ![Oracle](https://img.shields.io/badge/Oracle-Database-C74634?style=flat-square)
+
 ![JSP](https://img.shields.io/badge/JSP-JSTL-64748B?style=flat-square)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.8-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Maven](https://img.shields.io/badge/Apache_Maven-Build-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
@@ -15,19 +16,15 @@
 
 [프로젝트 개요](#1-프로젝트-개요) · [주요 기능 및 실행 화면](#3-주요-기능-및-실행-화면) · [핵심 구현](#5-핵심-구현) · [실행 방법](#7-실행-방법)
 
-<img src="docs/img/dept-list.png" alt="SpringDept 부서 목록 화면" width="960">
-
-*부서 목록 및 조회 건수 확인 화면*
-
 </div>
 
-### 시연 영상
+### 프로젝트 시연 영상
 
-**[▶ SpringDept 시연 영상 보기 (MP4 · 약 54초)](docs/video/spring-dept-demo.mp4)**
+https://github.com/user-attachments/assets/2f8c70fc-0a79-4ee5-9527-ec07ccd118bf
 
-<!-- VIDEO_EMBED: GitHub에서 업로드하여 발급받은 user-attachments/assets 영상 URL을 이 주석 바로 아래에 한 줄로 추가하세요. -->
-
-부서 목록 조회, 입력 오류 안내, 50번 부서 등록, 지역 수정, 삭제 후 목록 복귀 과정을 시연합니다.
+<p align="center">
+  <em>부서 조회 → 입력값 검증 → 등록 → 수정 → 삭제의 전체 흐름을 시연합니다.</em>
+</p>
 
 ## 1. 프로젝트 개요
 
